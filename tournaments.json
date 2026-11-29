@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28T06:00:44.537Z",
+  "updatedAt": "2026-11-29T05:17:48.533Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
           "name": "Mizzou Scrummit 2026",
           "id": 978955,
-          "numAttendees": 0,
+          "numAttendees": 16,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1795971600,
@@ -15,7 +15,7 @@
           "events": [
             {
               "name": "Ultimate Scrummit",
-              "numEntrants": 0
+              "numEntrants": 16
             }
           ]
         },
@@ -53,9 +53,34 @@
           ]
         },
         {
+          "name": "Gogi's Bulgogi-Bash! #9",
+          "id": 979154,
+          "numAttendees": 0,
+          "city": "Warrensburg",
+          "addrState": "MO",
+          "startAt": 1796090400,
+          "slug": "tournament/gogi-s-bulgogi-bash-9",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/979154/image-f20bc9ae24fbffb29f082f9e4d09b585.jpg",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/979154/image-76bff0a35effa96e930e005029adf747.jpg",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 0
+            }
+          ]
+        },
+        {
           "name": "Smash @ Mizzou 200 $100 POT BONUS!",
           "id": 975133,
-          "numAttendees": 23,
+          "numAttendees": 24,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1796169600,
@@ -73,15 +98,15 @@
           "events": [
             {
               "name": "Rivals 2",
-              "numEntrants": 4
+              "numEntrants": 5
             },
             {
               "name": "Guilty Gear: Strive",
-              "numEntrants": 1
+              "numEntrants": 2
             },
             {
               "name": "UNI 2",
-              "numEntrants": 1
+              "numEntrants": 2
             },
             {
               "name": "Ultimate Singles",
@@ -96,32 +121,32 @@
         {
           "name": "Don't Miss the Tech! #1 @ Crowder Joplin",
           "id": 977629,
-          "numAttendees": 7,
+          "numAttendees": 10,
           "city": "Joplin",
           "addrState": "MO",
           "startAt": 1796170500,
           "slug": "tournament/don-t-miss-the-tech-1-crowder-joplin",
           "images": [
             {
-              "url": "https://images.start.gg/images/tournament/977629/image-36a6a29841f7d04d28b448439c7c063e.jpg",
-              "type": "profile"
+              "url": "https://images.start.gg/images/tournament/977629/image-70c20d7a467652453b3351e517e1e2cd.png",
+              "type": "banner"
             },
             {
-              "url": "https://images.start.gg/images/tournament/977629/image-a69a70a0e1f85bcae03d5798307aa774.jpg",
-              "type": "banner"
+              "url": "https://images.start.gg/images/tournament/977629/image-36543c5fad7f1a59c59e9a348459ed5b.webp",
+              "type": "profile"
             }
           ],
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 7
+              "numEntrants": 10
             }
           ]
         },
         {
           "name": "Kachow Kup 38: She Julianed My Johnson Til I Druuled",
           "id": 975023,
-          "numAttendees": 2,
+          "numAttendees": 3,
           "city": "Ste. Genevieve",
           "addrState": "MO",
           "startAt": 1796427000,
@@ -139,7 +164,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 2
+              "numEntrants": 3
             }
           ]
         },
