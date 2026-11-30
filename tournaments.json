@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T05:17:48.533Z",
+  "updatedAt": "2026-11-30T05:52:56.172Z",
   "data": {
     "Missouri": {
       "nodes": [
@@ -16,13 +16,21 @@
             {
               "name": "Ultimate Scrummit",
               "numEntrants": 16
+            },
+            {
+              "name": "SCRUMMIT FINAL BRACKET",
+              "numEntrants": 16
+            },
+            {
+              "name": "SCRUMMIT DRAFT CREWS",
+              "numEntrants": 4
             }
           ]
         },
         {
           "name": "Gold Rush #100",
           "id": 975940,
-          "numAttendees": 11,
+          "numAttendees": 13,
           "city": "Rolla",
           "addrState": "MO",
           "startAt": 1796086800,
@@ -40,7 +48,7 @@
           "events": [
             {
               "name": "Ultimate Singles (Midwest United)",
-              "numEntrants": 8
+              "numEntrants": 9
             },
             {
               "name": "Street Fighter 6",
@@ -48,7 +56,7 @@
             },
             {
               "name": "Project+ Singles",
-              "numEntrants": 5
+              "numEntrants": 6
             }
           ]
         },
@@ -80,7 +88,7 @@
         {
           "name": "Smash @ Mizzou 200 $100 POT BONUS!",
           "id": 975133,
-          "numAttendees": 24,
+          "numAttendees": 25,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1796169600,
@@ -110,7 +118,7 @@
             },
             {
               "name": "Ultimate Singles",
-              "numEntrants": 23
+              "numEntrants": 24
             },
             {
               "name": "Redemption Bracket",
@@ -121,7 +129,7 @@
         {
           "name": "Don't Miss the Tech! #1 @ Crowder Joplin",
           "id": 977629,
-          "numAttendees": 10,
+          "numAttendees": 11,
           "city": "Joplin",
           "addrState": "MO",
           "startAt": 1796170500,
@@ -139,7 +147,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 10
+              "numEntrants": 11
             }
           ]
         },
@@ -171,7 +179,7 @@
         {
           "name": "Valhalla II",
           "id": 963880,
-          "numAttendees": 13,
+          "numAttendees": 14,
           "city": "Marshall",
           "addrState": "MO",
           "startAt": 1796493600,
@@ -189,7 +197,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 13
+              "numEntrants": 14
             },
             {
               "name": "Redemption",
