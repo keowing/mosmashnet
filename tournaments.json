@@ -1,78 +1,12 @@
 {
-  "updatedAt": "2026-12-01T13:57:16.212Z",
+  "updatedAt": "2026-12-02T19:51:16.568Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
-          "name": "Smash @ Mizzou 200 $100 POT BONUS!",
-          "id": 975133,
-          "numAttendees": 43,
-          "city": "Columbia",
-          "addrState": "MO",
-          "startAt": 1796169600,
-          "slug": "tournament/smash-mizzou-200-100-pot-bonus",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/975133/image-1b8dda1198b21ef8db4e62e2c9931d7c.png",
-              "type": "profile"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/975133/image-9efa4d64e44b37cb8e9b6fc22ed8a678.png",
-              "type": "banner"
-            }
-          ],
-          "events": [
-            {
-              "name": "Guilty Gear: Strive",
-              "numEntrants": 6
-            },
-            {
-              "name": "Rivals 2",
-              "numEntrants": 5
-            },
-            {
-              "name": "UNI 2",
-              "numEntrants": 4
-            },
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 38
-            },
-            {
-              "name": "Redemption Bracket",
-              "numEntrants": 15
-            }
-          ]
-        },
-        {
-          "name": "Don't Miss the Tech! #1 @ Crowder Joplin",
-          "id": 977629,
-          "numAttendees": 12,
-          "city": "Joplin",
-          "addrState": "MO",
-          "startAt": 1796170500,
-          "slug": "tournament/don-t-miss-the-tech-1-crowder-joplin",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/977629/image-70c20d7a467652453b3351e517e1e2cd.png",
-              "type": "banner"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/977629/image-36543c5fad7f1a59c59e9a348459ed5b.webp",
-              "type": "profile"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 12
-            }
-          ]
-        },
-        {
           "name": "PHAZE ➠ FUSION 92",
           "id": 979615,
-          "numAttendees": 17,
+          "numAttendees": 32,
           "city": "Florissant",
           "addrState": "MO",
           "startAt": 1796257800,
@@ -90,11 +24,40 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 16
+              "numEntrants": 31
             },
             {
               "name": "TEKKEN 8",
-              "numEntrants": 3
+              "numEntrants": 5
+            },
+            {
+              "name": "Ultimate Redemption",
+              "numEntrants": 0
+            }
+          ]
+        },
+        {
+          "name": "Smash Cafe #564",
+          "id": 980458,
+          "numAttendees": 2,
+          "city": "Independence",
+          "addrState": "MO",
+          "startAt": 1796259600,
+          "slug": "tournament/smash-cafe-564",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/980458/image-bc6ecf70a928e7af81e735d6987079d4.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/980458/image-052a1ff9ac2c0f94f45003048a4eb9ba.png",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Smash Ultimate Singles",
+              "numEntrants": 2
             },
             {
               "name": "Ultimate Redemption",
@@ -124,6 +87,39 @@
             {
               "name": "Ultimate Singles",
               "numEntrants": 5
+            }
+          ]
+        },
+        {
+          "name": "Strike! 85",
+          "id": 980275,
+          "numAttendees": 0,
+          "city": "Kansas City",
+          "addrState": "MO",
+          "startAt": 1796430600,
+          "slug": "tournament/strike-85",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/980275/image-fcd3bf471c8f16005da75a04a416bf0b.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/980275/image-de6c0b018dffb3d46b35156353e5fb30.png",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 0
+            },
+            {
+              "name": "Rivals 2 Singles",
+              "numEntrants": 0
+            },
+            {
+              "name": "Ultimate Redemption",
+              "numEntrants": 0
             }
           ]
         },
@@ -169,6 +165,27 @@
             {
               "name": "Ultimate Singles",
               "numEntrants": 0
+            }
+          ]
+        },
+        {
+          "name": "Pack Rat Infestation December",
+          "id": 980358,
+          "numAttendees": 1,
+          "city": "Warrenton",
+          "addrState": "MO",
+          "startAt": 1797292800,
+          "slug": "tournament/pack-rat-infestation-december",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/980358/image-557906052af6685081bc0c1cf22da231.jpg",
+              "type": "profile"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ulitmate Singles",
+              "numEntrants": 1
             }
           ]
         },
