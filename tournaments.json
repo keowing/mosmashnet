@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-03T23:26:33.446Z",
+  "updatedAt": "2026-12-04T12:41:22.507Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
           "name": "Kachow Kup 38: She Julianed My Johnson Til I Druuled",
           "id": 975023,
-          "numAttendees": 5,
+          "numAttendees": 7,
           "city": "Ste. Genevieve",
           "addrState": "MO",
           "startAt": 1796427000,
@@ -24,14 +24,14 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 5
+              "numEntrants": 7
             }
           ]
         },
         {
           "name": "Strike! 85",
           "id": 980275,
-          "numAttendees": 0,
+          "numAttendees": 1,
           "city": "Kansas City",
           "addrState": "MO",
           "startAt": 1796430600,
@@ -49,7 +49,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 0
+              "numEntrants": 1
             },
             {
               "name": "Rivals 2 Singles",
@@ -103,6 +103,31 @@
             {
               "name": "Ultimate Singles",
               "numEntrants": 0
+            }
+          ]
+        },
+        {
+          "name": "Don't Miss the Tech! #2 @ Crowder Joplin",
+          "id": 980869,
+          "numAttendees": 3,
+          "city": "Joplin",
+          "addrState": "MO",
+          "startAt": 1796775240,
+          "slug": "tournament/don-t-miss-the-tech-2-crowder-joplin",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/980869/image-2e23f90010e4af78bcc70bf7babbc283.png",
+              "type": "banner"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/980869/image-56fb39953175da53dea9af8a4c95348a.webp",
+              "type": "profile"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 3
             }
           ]
         },
