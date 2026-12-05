@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-04T12:41:22.507Z",
+  "updatedAt": "2026-12-05T05:47:34.992Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
           "name": "Kachow Kup 38: She Julianed My Johnson Til I Druuled",
           "id": 975023,
-          "numAttendees": 7,
+          "numAttendees": 9,
           "city": "Ste. Genevieve",
           "addrState": "MO",
           "startAt": 1796427000,
@@ -24,14 +24,14 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 7
+              "numEntrants": 9
             }
           ]
         },
         {
           "name": "Strike! 85",
           "id": 980275,
-          "numAttendees": 1,
+          "numAttendees": 24,
           "city": "Kansas City",
           "addrState": "MO",
           "startAt": 1796430600,
@@ -48,23 +48,23 @@
           ],
           "events": [
             {
-              "name": "Ultimate Singles",
-              "numEntrants": 1
+              "name": "ROA2: Oops! All Burnette",
+              "numEntrants": 3
             },
             {
-              "name": "Rivals 2 Singles",
-              "numEntrants": 0
+              "name": "Ultimate Singles",
+              "numEntrants": 23
             },
             {
               "name": "Ultimate Redemption",
-              "numEntrants": 0
+              "numEntrants": 8
             }
           ]
         },
         {
           "name": "Valhalla II",
           "id": 963880,
-          "numAttendees": 14,
+          "numAttendees": 12,
           "city": "Marshall",
           "addrState": "MO",
           "startAt": 1796493600,
@@ -82,7 +82,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 14
+              "numEntrants": 12
             },
             {
               "name": "Redemption",
@@ -109,7 +109,7 @@
         {
           "name": "Don't Miss the Tech! #2 @ Crowder Joplin",
           "id": 980869,
-          "numAttendees": 3,
+          "numAttendees": 10,
           "city": "Joplin",
           "addrState": "MO",
           "startAt": 1796775240,
@@ -127,7 +127,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 3
+              "numEntrants": 10
             }
           ]
         },
