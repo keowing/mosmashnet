@@ -1,70 +1,12 @@
 {
-  "updatedAt": "2026-12-05T05:47:34.992Z",
+  "updatedAt": "2026-12-06T05:31:56.420Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
-          "name": "Kachow Kup 38: She Julianed My Johnson Til I Druuled",
-          "id": 975023,
-          "numAttendees": 9,
-          "city": "Ste. Genevieve",
-          "addrState": "MO",
-          "startAt": 1796427000,
-          "slug": "tournament/kachow-kup-38-she-julianed-my-johnson-til-i-druuled",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/975023/image-f311923d6ed1635f5f4a8d36b040abd9.jpg",
-              "type": "banner"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/975023/image-c79471f46d6b5b0a79d376fac42c8e38.jpg",
-              "type": "profile"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 9
-            }
-          ]
-        },
-        {
-          "name": "Strike! 85",
-          "id": 980275,
-          "numAttendees": 24,
-          "city": "Kansas City",
-          "addrState": "MO",
-          "startAt": 1796430600,
-          "slug": "tournament/strike-85",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/980275/image-fcd3bf471c8f16005da75a04a416bf0b.png",
-              "type": "profile"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/980275/image-de6c0b018dffb3d46b35156353e5fb30.png",
-              "type": "banner"
-            }
-          ],
-          "events": [
-            {
-              "name": "ROA2: Oops! All Burnette",
-              "numEntrants": 3
-            },
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 23
-            },
-            {
-              "name": "Ultimate Redemption",
-              "numEntrants": 8
-            }
-          ]
-        },
-        {
           "name": "Valhalla II",
           "id": 963880,
-          "numAttendees": 12,
+          "numAttendees": 9,
           "city": "Marshall",
           "addrState": "MO",
           "startAt": 1796493600,
@@ -82,18 +24,47 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 12
+              "numEntrants": 9
             },
             {
               "name": "Redemption",
+              "numEntrants": 5
+            }
+          ]
+        },
+        {
+          "name": "Bracket @ Haven Games",
+          "id": 981457,
+          "numAttendees": 2,
+          "city": "Nixa",
+          "addrState": "MO",
+          "startAt": 1796580000,
+          "slug": "tournament/bracket-haven-games",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/981457/image-48596dc5bdccd6f1268653cea27a2723.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/981457/image-45eb17d3337ec8dc3f7c8625977773ba.png",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
               "numEntrants": 2
+            },
+            {
+              "name": "Ultimate Redemption",
+              "numEntrants": 0
             }
           ]
         },
         {
           "name": "Smash at Midwest Retro #4 (FREE ENTRY)",
           "id": 978682,
-          "numAttendees": 0,
+          "numAttendees": 2,
           "city": "Troy",
           "addrState": "MO",
           "startAt": 1796601600,
@@ -102,7 +73,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 0
+              "numEntrants": 2
             }
           ]
         },
@@ -172,11 +143,66 @@
               "numEntrants": 6
             }
           ]
+        },
+        {
+          "name": "Deino's Den 4",
+          "id": 980952,
+          "numAttendees": 1,
+          "city": "Bonne Terre",
+          "addrState": "MO",
+          "startAt": 1797987600,
+          "slug": "tournament/deino-s-den-4",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/980952/image-1d1e1be5695e4030a8d5d7ab9a792458.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/980952/image-4430dca939f8f074d902a91065f87ccb.jpg",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 1
+            }
+          ]
         }
       ]
     },
     "KansasCityKS": {
-      "nodes": []
+      "nodes": [
+        {
+          "name": "Rock Chalk Jab Lock 211",
+          "id": 981379,
+          "numAttendees": 2,
+          "city": "Lawrence",
+          "addrState": "KS",
+          "startAt": 1796605200,
+          "slug": "tournament/rock-chalk-jab-lock-211",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/981379/image-ef0a9e43c4984fa0293ca01484cc8624.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/981379/image-f109c1934118b37bde38d4db63f7b615.png",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 2
+            },
+            {
+              "name": "Redemption Bracket",
+              "numEntrants": 0
+            }
+          ]
+        }
+      ]
     }
   }
 }
