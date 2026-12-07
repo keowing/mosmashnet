@@ -1,41 +1,12 @@
 {
-  "updatedAt": "2026-12-06T05:31:56.420Z",
+  "updatedAt": "2026-12-07T05:54:44.388Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
-          "name": "Valhalla II",
-          "id": 963880,
-          "numAttendees": 9,
-          "city": "Marshall",
-          "addrState": "MO",
-          "startAt": 1796493600,
-          "slug": "tournament/valhalla-ii-1",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/963880/image-46bf393ca842d3ad68ce1e0f49bc36e0.png",
-              "type": "banner"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/963880/image-6da55d8f4718502ecf108da274079e1e.png",
-              "type": "profile"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 9
-            },
-            {
-              "name": "Redemption",
-              "numEntrants": 5
-            }
-          ]
-        },
-        {
           "name": "Bracket @ Haven Games",
           "id": 981457,
-          "numAttendees": 2,
+          "numAttendees": 3,
           "city": "Nixa",
           "addrState": "MO",
           "startAt": 1796580000,
@@ -53,7 +24,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 2
+              "numEntrants": 3
             },
             {
               "name": "Ultimate Redemption",
@@ -64,7 +35,7 @@
         {
           "name": "Smash at Midwest Retro #4 (FREE ENTRY)",
           "id": 978682,
-          "numAttendees": 2,
+          "numAttendees": 4,
           "city": "Troy",
           "addrState": "MO",
           "startAt": 1796601600,
@@ -73,14 +44,14 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 2
+              "numEntrants": 4
             }
           ]
         },
         {
           "name": "Don't Miss the Tech! #2 @ Crowder Joplin",
           "id": 980869,
-          "numAttendees": 10,
+          "numAttendees": 11,
           "city": "Joplin",
           "addrState": "MO",
           "startAt": 1796775240,
@@ -98,7 +69,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 10
+              "numEntrants": 11
             }
           ]
         },
@@ -147,7 +118,7 @@
         {
           "name": "Deino's Den 4",
           "id": 980952,
-          "numAttendees": 1,
+          "numAttendees": 2,
           "city": "Bonne Terre",
           "addrState": "MO",
           "startAt": 1797987600,
@@ -165,7 +136,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 1
+              "numEntrants": 2
             }
           ]
         }
@@ -176,7 +147,7 @@
         {
           "name": "Rock Chalk Jab Lock 211",
           "id": 981379,
-          "numAttendees": 2,
+          "numAttendees": 19,
           "city": "Lawrence",
           "addrState": "KS",
           "startAt": 1796605200,
@@ -194,11 +165,11 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 2
+              "numEntrants": 18
             },
             {
               "name": "Redemption Bracket",
-              "numEntrants": 0
+              "numEntrants": 7
             }
           ]
         }
