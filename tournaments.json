@@ -1,57 +1,12 @@
 {
-  "updatedAt": "2026-12-07T05:54:44.388Z",
+  "updatedAt": "2026-12-08T09:35:55.837Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
-          "name": "Bracket @ Haven Games",
-          "id": 981457,
-          "numAttendees": 3,
-          "city": "Nixa",
-          "addrState": "MO",
-          "startAt": 1796580000,
-          "slug": "tournament/bracket-haven-games",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/981457/image-48596dc5bdccd6f1268653cea27a2723.png",
-              "type": "profile"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/981457/image-45eb17d3337ec8dc3f7c8625977773ba.png",
-              "type": "banner"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 3
-            },
-            {
-              "name": "Ultimate Redemption",
-              "numEntrants": 0
-            }
-          ]
-        },
-        {
-          "name": "Smash at Midwest Retro #4 (FREE ENTRY)",
-          "id": 978682,
-          "numAttendees": 4,
-          "city": "Troy",
-          "addrState": "MO",
-          "startAt": 1796601600,
-          "slug": "tournament/smash-at-midwest-retro-4-free-entry",
-          "images": [],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 4
-            }
-          ]
-        },
-        {
           "name": "Don't Miss the Tech! #2 @ Crowder Joplin",
           "id": 980869,
-          "numAttendees": 11,
+          "numAttendees": 12,
           "city": "Joplin",
           "addrState": "MO",
           "startAt": 1796775240,
@@ -69,7 +24,81 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 11
+              "numEntrants": 12
+            }
+          ]
+        },
+        {
+          "name": "Smash @ Mizzou 201",
+          "id": 981898,
+          "numAttendees": 3,
+          "city": "Columbia",
+          "addrState": "MO",
+          "startAt": 1796776200,
+          "slug": "tournament/smash-mizzou-201",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/981898/image-34842759774ecd03d9941ed985e4415f.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/981898/image-0bd374662fa51b92eab13b8c61959d83.png",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Avatar Legends",
+              "numEntrants": 1
+            },
+            {
+              "name": "Rivals 2",
+              "numEntrants": 1
+            },
+            {
+              "name": "MBAACC",
+              "numEntrants": 0
+            },
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 2
+            },
+            {
+              "name": "Redemption Bracket",
+              "numEntrants": 0
+            }
+          ]
+        },
+        {
+          "name": "PHAZE ➠ FUSION 93",
+          "id": 981839,
+          "numAttendees": 14,
+          "city": "Florissant",
+          "addrState": "MO",
+          "startAt": 1796862600,
+          "slug": "tournament/phaze-fusion-93",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/981839/image-1ecc09104a0d50bb0609f34c9a30bc2a.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/981839/image-ad722b5f7661a61c57fd7e40f4d10699.jpg",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 14
+            },
+            {
+              "name": "Seven's Singles (Items On)",
+              "numEntrants": 8
+            },
+            {
+              "name": "Ultimate Redemption",
+              "numEntrants": 0
             }
           ]
         },
@@ -97,7 +126,7 @@
         {
           "name": "Smash Bro Showdown",
           "id": 977298,
-          "numAttendees": 6,
+          "numAttendees": 8,
           "city": "Saint Charles",
           "addrState": "MO",
           "startAt": 1797636600,
@@ -111,14 +140,14 @@
           "events": [
             {
               "name": "Round Robin Play - Double Elim Bracket after seeding",
-              "numEntrants": 6
+              "numEntrants": 8
             }
           ]
         },
         {
           "name": "Deino's Den 4",
           "id": 980952,
-          "numAttendees": 2,
+          "numAttendees": 4,
           "city": "Bonne Terre",
           "addrState": "MO",
           "startAt": 1797987600,
@@ -136,44 +165,67 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 2
+              "numEntrants": 4
+            }
+          ]
+        },
+        {
+          "name": "The Zou 8",
+          "id": 980571,
+          "numAttendees": 12,
+          "city": "Columbia",
+          "addrState": "MO",
+          "startAt": 1801926000,
+          "slug": "tournament/the-zou-8",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/980571/image-296f95e1e21e9518c47db0647913179c.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/980571/image-a31362ba557de6b691f7a78cf7db030e.png",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Rivals of Aether II",
+              "numEntrants": 1
+            },
+            {
+              "name": "SSBU Doubles",
+              "numEntrants": 1
+            },
+            {
+              "name": "Guilty Gear: Strive",
+              "numEntrants": 0
+            },
+            {
+              "name": "Melee Doubles",
+              "numEntrants": 0
+            },
+            {
+              "name": "Melee Singles",
+              "numEntrants": 0
+            },
+            {
+              "name": "SSBU Singles",
+              "numEntrants": 12
+            },
+            {
+              "name": "Melee Redemption Bracket",
+              "numEntrants": 0
+            },
+            {
+              "name": "SSBU Redemption Bracket",
+              "numEntrants": 0
             }
           ]
         }
       ]
     },
     "KansasCityKS": {
-      "nodes": [
-        {
-          "name": "Rock Chalk Jab Lock 211",
-          "id": 981379,
-          "numAttendees": 19,
-          "city": "Lawrence",
-          "addrState": "KS",
-          "startAt": 1796605200,
-          "slug": "tournament/rock-chalk-jab-lock-211",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/981379/image-ef0a9e43c4984fa0293ca01484cc8624.png",
-              "type": "profile"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/981379/image-f109c1934118b37bde38d4db63f7b615.png",
-              "type": "banner"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 18
-            },
-            {
-              "name": "Redemption Bracket",
-              "numEntrants": 7
-            }
-          ]
-        }
-      ]
+      "nodes": []
     }
   }
 }
