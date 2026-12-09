@@ -1,78 +1,12 @@
 {
-  "updatedAt": "2026-12-08T09:35:55.837Z",
+  "updatedAt": "2026-12-09T09:17:18.371Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
-          "name": "Don't Miss the Tech! #2 @ Crowder Joplin",
-          "id": 980869,
-          "numAttendees": 12,
-          "city": "Joplin",
-          "addrState": "MO",
-          "startAt": 1796775240,
-          "slug": "tournament/don-t-miss-the-tech-2-crowder-joplin",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/980869/image-2e23f90010e4af78bcc70bf7babbc283.png",
-              "type": "banner"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/980869/image-56fb39953175da53dea9af8a4c95348a.webp",
-              "type": "profile"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 12
-            }
-          ]
-        },
-        {
-          "name": "Smash @ Mizzou 201",
-          "id": 981898,
-          "numAttendees": 3,
-          "city": "Columbia",
-          "addrState": "MO",
-          "startAt": 1796776200,
-          "slug": "tournament/smash-mizzou-201",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/981898/image-34842759774ecd03d9941ed985e4415f.png",
-              "type": "profile"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/981898/image-0bd374662fa51b92eab13b8c61959d83.png",
-              "type": "banner"
-            }
-          ],
-          "events": [
-            {
-              "name": "Avatar Legends",
-              "numEntrants": 1
-            },
-            {
-              "name": "Rivals 2",
-              "numEntrants": 1
-            },
-            {
-              "name": "MBAACC",
-              "numEntrants": 0
-            },
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 2
-            },
-            {
-              "name": "Redemption Bracket",
-              "numEntrants": 0
-            }
-          ]
-        },
-        {
           "name": "PHAZE ➠ FUSION 93",
           "id": 981839,
-          "numAttendees": 14,
+          "numAttendees": 24,
           "city": "Florissant",
           "addrState": "MO",
           "startAt": 1796862600,
@@ -90,11 +24,11 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 14
+              "numEntrants": 24
             },
             {
               "name": "Seven's Singles (Items On)",
-              "numEntrants": 8
+              "numEntrants": 12
             },
             {
               "name": "Ultimate Redemption",
@@ -172,7 +106,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 12,
+          "numAttendees": 13,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -210,7 +144,7 @@
             },
             {
               "name": "SSBU Singles",
-              "numEntrants": 12
+              "numEntrants": 13
             },
             {
               "name": "Melee Redemption Bracket",
