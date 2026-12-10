@@ -1,41 +1,8 @@
 {
-  "updatedAt": "2026-12-09T09:17:18.371Z",
+  "updatedAt": "2026-12-10T12:42:13.424Z",
   "data": {
     "Missouri": {
       "nodes": [
-        {
-          "name": "PHAZE ➠ FUSION 93",
-          "id": 981839,
-          "numAttendees": 24,
-          "city": "Florissant",
-          "addrState": "MO",
-          "startAt": 1796862600,
-          "slug": "tournament/phaze-fusion-93",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/981839/image-1ecc09104a0d50bb0609f34c9a30bc2a.png",
-              "type": "profile"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/981839/image-ad722b5f7661a61c57fd7e40f4d10699.jpg",
-              "type": "banner"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 24
-            },
-            {
-              "name": "Seven's Singles (Items On)",
-              "numEntrants": 12
-            },
-            {
-              "name": "Ultimate Redemption",
-              "numEntrants": 0
-            }
-          ]
-        },
         {
           "name": "Pack Rat Infestation December",
           "id": 980358,
@@ -60,7 +27,7 @@
         {
           "name": "Smash Bro Showdown",
           "id": 977298,
-          "numAttendees": 8,
+          "numAttendees": 9,
           "city": "Saint Charles",
           "addrState": "MO",
           "startAt": 1797636600,
@@ -74,7 +41,7 @@
           "events": [
             {
               "name": "Round Robin Play - Double Elim Bracket after seeding",
-              "numEntrants": 8
+              "numEntrants": 9
             }
           ]
         },
@@ -100,6 +67,31 @@
             {
               "name": "Ultimate Singles",
               "numEntrants": 4
+            }
+          ]
+        },
+        {
+          "name": "Wok Around The Burg! ($200 POT BONUS!)",
+          "id": 982855,
+          "numAttendees": 3,
+          "city": "Warrensburg",
+          "addrState": "MO",
+          "startAt": 1800313200,
+          "slug": "tournament/wok-around-the-burg-200-pot-bonus",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/982855/image-a78bf491b4eda87bc438dc576bf4d54f.png",
+              "type": "banner"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/982855/image-b1be6d3fb17f651a708e5492292b2622.png",
+              "type": "profile"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 3
             }
           ]
         },
