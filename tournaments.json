@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T13:23:47.055Z",
+  "updatedAt": "2026-12-12T13:28:26.852Z",
   "data": {
     "Missouri": {
       "nodes": [
@@ -27,7 +27,7 @@
         {
           "name": "Don't Miss the Tech! #3 @ Crowder Joplin",
           "id": 983072,
-          "numAttendees": 3,
+          "numAttendees": 8,
           "city": "Joplin",
           "addrState": "MO",
           "startAt": 1797377400,
@@ -45,7 +45,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 3
+              "numEntrants": 8
             }
           ]
         },
@@ -123,7 +123,7 @@
         {
           "name": "Wok Around The Burg! ($200 POT BONUS!)",
           "id": 982855,
-          "numAttendees": 6,
+          "numAttendees": 7,
           "city": "Warrensburg",
           "addrState": "MO",
           "startAt": 1800313200,
@@ -141,7 +141,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 6
+              "numEntrants": 7
             }
           ]
         },
