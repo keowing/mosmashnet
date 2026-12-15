@@ -1,33 +1,12 @@
 {
-  "updatedAt": "2026-12-14T12:08:13.730Z",
+  "updatedAt": "2026-12-15T18:01:33.388Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
-          "name": "Pack Rat Infestation December",
-          "id": 980358,
-          "numAttendees": 4,
-          "city": "Warrenton",
-          "addrState": "MO",
-          "startAt": 1797292800,
-          "slug": "tournament/pack-rat-infestation-december",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/980358/image-557906052af6685081bc0c1cf22da231.jpg",
-              "type": "profile"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ulitmate Singles",
-              "numEntrants": 4
-            }
-          ]
-        },
-        {
           "name": "Don't Miss the Tech! #3 @ Crowder Joplin",
           "id": 983072,
-          "numAttendees": 16,
+          "numAttendees": 21,
           "city": "Joplin",
           "addrState": "MO",
           "startAt": 1797377400,
@@ -45,7 +24,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 16
+              "numEntrants": 21
             },
             {
               "name": "Redemption Bracket",
@@ -56,7 +35,7 @@
         {
           "name": "PHAZE ➠ FUSION 94",
           "id": 983929,
-          "numAttendees": 1,
+          "numAttendees": 14,
           "city": "Florissant",
           "addrState": "MO",
           "startAt": 1797467400,
@@ -74,7 +53,11 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 1
+              "numEntrants": 14
+            },
+            {
+              "name": "Brawl Singles",
+              "numEntrants": 6
             },
             {
               "name": "Ultimate Redemption",
@@ -106,7 +89,7 @@
         {
           "name": "A Very Dudly Christmas! ($100 Pot Bonus)",
           "id": 982856,
-          "numAttendees": 12,
+          "numAttendees": 14,
           "city": "Springfield",
           "addrState": "MO",
           "startAt": 1797701400,
@@ -125,6 +108,26 @@
             {
               "name": "Ultimate Singles",
               "numEntrants": 12
+            },
+            {
+              "name": "Melee Singles",
+              "numEntrants": 3
+            }
+          ]
+        },
+        {
+          "name": "Smash at Midwest Retro #5 (FREE ENTRY)",
+          "id": 984208,
+          "numAttendees": 2,
+          "city": "Troy",
+          "addrState": "MO",
+          "startAt": 1797811200,
+          "slug": "tournament/smash-at-midwest-retro-5-free-entry",
+          "images": [],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 2
             }
           ]
         },
@@ -206,7 +209,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 13,
+          "numAttendees": 15,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -223,8 +226,12 @@
           ],
           "events": [
             {
+              "name": "Melee Singles",
+              "numEntrants": 2
+            },
+            {
               "name": "Rivals of Aether II",
-              "numEntrants": 1
+              "numEntrants": 2
             },
             {
               "name": "SSBU Doubles",
@@ -236,10 +243,6 @@
             },
             {
               "name": "Melee Doubles",
-              "numEntrants": 0
-            },
-            {
-              "name": "Melee Singles",
               "numEntrants": 0
             },
             {
