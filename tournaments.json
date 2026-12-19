@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T03:44:42.975Z",
+  "updatedAt": "2026-12-19T03:40:41.041Z",
   "data": {
     "Missouri": {
       "nodes": [
@@ -25,9 +25,38 @@
           ]
         },
         {
+          "name": "Strike! 87",
+          "id": 985093,
+          "numAttendees": 17,
+          "city": "Kansas City",
+          "addrState": "MO",
+          "startAt": 1797640200,
+          "slug": "tournament/strike-87",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/985093/image-1979c3633d5c85ae27e79320d05cbcd6.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/985093/image-4bfb70f7d4d6bcd92797361825e463c4.png",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 17
+            },
+            {
+              "name": "Ultimate Redemption",
+              "numEntrants": 7
+            }
+          ]
+        },
+        {
           "name": "A Very Dudly Christmas! ($100 Pot Bonus)",
           "id": 982856,
-          "numAttendees": 18,
+          "numAttendees": 20,
           "city": "Springfield",
           "addrState": "MO",
           "startAt": 1797701400,
@@ -45,11 +74,11 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 16
+              "numEntrants": 17
             },
             {
               "name": "Melee Singles",
-              "numEntrants": 4
+              "numEntrants": 5
             }
           ]
         },
@@ -72,7 +101,7 @@
         {
           "name": "Don't Miss the Tech! #4 @ Crowder Joplin",
           "id": 984998,
-          "numAttendees": 1,
+          "numAttendees": 3,
           "city": "Joplin",
           "addrState": "MO",
           "startAt": 1797982200,
@@ -90,7 +119,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 1
+              "numEntrants": 3
             },
             {
               "name": "Redemption Bracket",
@@ -205,7 +234,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 16,
+          "numAttendees": 17,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -222,12 +251,12 @@
           ],
           "events": [
             {
-              "name": "Rivals of Aether II",
+              "name": "Melee Singles",
               "numEntrants": 3
             },
             {
-              "name": "Melee Singles",
-              "numEntrants": 2
+              "name": "Rivals of Aether II",
+              "numEntrants": 3
             },
             {
               "name": "SSBU Doubles",
