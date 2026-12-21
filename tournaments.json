@@ -1,37 +1,8 @@
 {
-  "updatedAt": "2026-12-20T03:25:45.677Z",
+  "updatedAt": "2026-12-21T03:45:02.107Z",
   "data": {
     "Missouri": {
       "nodes": [
-        {
-          "name": "A Very Dudly Christmas! ($100 Pot Bonus)",
-          "id": 982856,
-          "numAttendees": 22,
-          "city": "Springfield",
-          "addrState": "MO",
-          "startAt": 1797701400,
-          "slug": "tournament/a-very-dudly-christmas-100-pot-bonus",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/982856/image-530e12361c04cb72dcc6da3ad04b166d.jpg",
-              "type": "banner"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/982856/image-653e97e97e3f4a232f166d530a336598.png",
-              "type": "profile"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 18
-            },
-            {
-              "name": "Melee Singles",
-              "numEntrants": 6
-            }
-          ]
-        },
         {
           "name": "Smash at Midwest Retro #5 (FREE ENTRY)",
           "id": 984208,
@@ -51,7 +22,7 @@
         {
           "name": "Don't Miss the Tech! #4 @ Crowder Joplin",
           "id": 984998,
-          "numAttendees": 5,
+          "numAttendees": 6,
           "city": "Joplin",
           "addrState": "MO",
           "startAt": 1797982200,
@@ -69,18 +40,18 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 5
+              "numEntrants": 6
             },
             {
               "name": "Redemption Bracket",
-              "numEntrants": 0
+              "numEntrants": 1
             }
           ]
         },
         {
           "name": "Deino's Den 4",
           "id": 980952,
-          "numAttendees": 7,
+          "numAttendees": 8,
           "city": "Bonne Terre",
           "addrState": "MO",
           "startAt": 1797987600,
@@ -98,7 +69,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 7
+              "numEntrants": 8
             }
           ]
         },
