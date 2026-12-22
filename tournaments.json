@@ -1,21 +1,34 @@
 {
-  "updatedAt": "2026-12-21T03:45:02.107Z",
+  "updatedAt": "2026-12-22T05:19:03.229Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
-          "name": "Smash at Midwest Retro #5 (FREE ENTRY)",
-          "id": 984208,
-          "numAttendees": 3,
-          "city": "Troy",
+          "name": "Royale with Cheese #73",
+          "id": 985738,
+          "numAttendees": 21,
+          "city": "Lee's Summit",
           "addrState": "MO",
-          "startAt": 1797811200,
-          "slug": "tournament/smash-at-midwest-retro-5-free-entry",
-          "images": [],
+          "startAt": 1797901200,
+          "slug": "tournament/royale-with-cheese-73",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/985738/image-f431bd1eeda315d501f9638fe59a8622.png",
+              "type": "profile"
+            }
+          ],
           "events": [
             {
+              "name": "Redemption Bracket",
+              "numEntrants": 11
+            },
+            {
               "name": "Ultimate Singles",
-              "numEntrants": 3
+              "numEntrants": 18
+            },
+            {
+              "name": "Remix Singles",
+              "numEntrants": 5
             }
           ]
         },
@@ -51,7 +64,7 @@
         {
           "name": "Deino's Den 4",
           "id": 980952,
-          "numAttendees": 8,
+          "numAttendees": 11,
           "city": "Bonne Terre",
           "addrState": "MO",
           "startAt": 1797987600,
@@ -69,7 +82,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 8
+              "numEntrants": 11
             }
           ]
         },
@@ -155,7 +168,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 17,
+          "numAttendees": 21,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -193,7 +206,7 @@
             },
             {
               "name": "SSBU Singles",
-              "numEntrants": 13
+              "numEntrants": 17
             },
             {
               "name": "Melee Redemption Bracket",
