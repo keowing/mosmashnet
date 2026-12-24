@@ -1,65 +1,15 @@
 {
-  "updatedAt": "2026-12-23T04:35:43.317Z",
+  "updatedAt": "2026-12-24T04:41:25.033Z",
   "data": {
     "Missouri": {
       "nodes": [
-        {
-          "name": "Don't Miss the Tech! #4 @ Crowder Joplin",
-          "id": 984998,
-          "numAttendees": 10,
-          "city": "Joplin",
-          "addrState": "MO",
-          "startAt": 1797982200,
-          "slug": "tournament/don-t-miss-the-tech-4-crowder-joplin",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/984998/image-9244efeaeba6fcc63ffdf241e6a6b9e3.png",
-              "type": "banner"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/984998/image-1856f75614c0b32198584912b40474ed.webp",
-              "type": "profile"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 10
-            }
-          ]
-        },
-        {
-          "name": "Deino's Den 4",
-          "id": 980952,
-          "numAttendees": 17,
-          "city": "Bonne Terre",
-          "addrState": "MO",
-          "startAt": 1797987600,
-          "slug": "tournament/deino-s-den-4",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/980952/image-1d1e1be5695e4030a8d5d7ab9a792458.png",
-              "type": "profile"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/980952/image-4430dca939f8f074d902a91065f87ccb.jpg",
-              "type": "banner"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 17
-            }
-          ]
-        },
         {
           "name": "Smash Cafe #566",
           "id": 984637,
           "numAttendees": 2,
           "city": "Independence",
           "addrState": "MO",
-          "startAt": 1798074000,
+          "startAt": 1798678800,
           "slug": "tournament/smash-cafe-566",
           "images": [
             {
@@ -78,6 +28,22 @@
             },
             {
               "name": "Ultimate Redemption",
+              "numEntrants": 0
+            }
+          ]
+        },
+        {
+          "name": "Smash at Midwest Retro #5 (FREE ENTRY)",
+          "id": 984208,
+          "numAttendees": 0,
+          "city": "Troy",
+          "addrState": "MO",
+          "startAt": 1799020800,
+          "slug": "tournament/smash-at-midwest-retro-5-free-entry",
+          "images": [],
+          "events": [
+            {
+              "name": "Ultimate Singles",
               "numEntrants": 0
             }
           ]
@@ -135,7 +101,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 24,
+          "numAttendees": 31,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -152,20 +118,24 @@
           ],
           "events": [
             {
+              "name": "Rivals of Aether II",
+              "numEntrants": 5
+            },
+            {
               "name": "Melee Singles",
               "numEntrants": 4
             },
             {
-              "name": "Rivals of Aether II",
-              "numEntrants": 4
-            },
-            {
-              "name": "SSBU Doubles",
-              "numEntrants": 1
+              "name": "Avatar Legends: The Fighting Game",
+              "numEntrants": 3
             },
             {
               "name": "Guilty Gear: Strive",
-              "numEntrants": 0
+              "numEntrants": 3
+            },
+            {
+              "name": "SSBU Doubles",
+              "numEntrants": 2
             },
             {
               "name": "Melee Doubles",
@@ -173,7 +143,7 @@
             },
             {
               "name": "SSBU Singles",
-              "numEntrants": 19
+              "numEntrants": 23
             },
             {
               "name": "Melee Redemption Bracket",
