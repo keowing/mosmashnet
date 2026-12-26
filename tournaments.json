@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T04:23:35.205Z",
+  "updatedAt": "2026-12-26T04:21:43.262Z",
   "data": {
     "Missouri": {
       "nodes": [
@@ -101,7 +101,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 32,
+          "numAttendees": 33,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -143,7 +143,7 @@
             },
             {
               "name": "SSBU Singles",
-              "numEntrants": 24
+              "numEntrants": 25
             },
             {
               "name": "Melee Redemption Bracket",
