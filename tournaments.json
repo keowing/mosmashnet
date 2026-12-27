@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:21:43.262Z",
+  "updatedAt": "2026-12-27T03:59:59.676Z",
   "data": {
     "Missouri": {
       "nodes": [
@@ -101,7 +101,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 33,
+          "numAttendees": 35,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -122,12 +122,12 @@
               "numEntrants": 5
             },
             {
-              "name": "Melee Singles",
+              "name": "Avatar Legends: The Fighting Game",
               "numEntrants": 4
             },
             {
-              "name": "Avatar Legends: The Fighting Game",
-              "numEntrants": 3
+              "name": "Melee Singles",
+              "numEntrants": 4
             },
             {
               "name": "Guilty Gear: Strive",
@@ -143,7 +143,7 @@
             },
             {
               "name": "SSBU Singles",
-              "numEntrants": 25
+              "numEntrants": 26
             },
             {
               "name": "Melee Redemption Bracket",
