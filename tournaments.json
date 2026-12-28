@@ -1,8 +1,37 @@
 {
-  "updatedAt": "2026-12-27T03:59:59.676Z",
+  "updatedAt": "2026-12-28T04:29:37.765Z",
   "data": {
     "Missouri": {
       "nodes": [
+        {
+          "name": "PHAZE ➠ FUSION 95",
+          "id": 986792,
+          "numAttendees": 12,
+          "city": "Florissant",
+          "addrState": "MO",
+          "startAt": 1798677000,
+          "slug": "tournament/phaze-fusion-95",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/986792/image-77fa2a1859134151ac75f65640ce2f23.png",
+              "type": "profile"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/986792/image-d107ccefd2f8ac8855af869d9186fdc7.jpg",
+              "type": "banner"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 12
+            },
+            {
+              "name": "Ultimate Redemption",
+              "numEntrants": 0
+            }
+          ]
+        },
         {
           "name": "Smash Cafe #566",
           "id": 984637,
@@ -76,7 +105,7 @@
         {
           "name": "Wok Around The Burg! ($200 POT BONUS!)",
           "id": 982855,
-          "numAttendees": 7,
+          "numAttendees": 8,
           "city": "Warrensburg",
           "addrState": "MO",
           "startAt": 1800313200,
@@ -94,14 +123,14 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 7
+              "numEntrants": 8
             }
           ]
         },
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 35,
+          "numAttendees": 38,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -135,7 +164,7 @@
             },
             {
               "name": "SSBU Doubles",
-              "numEntrants": 2
+              "numEntrants": 3
             },
             {
               "name": "Melee Doubles",
@@ -143,7 +172,7 @@
             },
             {
               "name": "SSBU Singles",
-              "numEntrants": 26
+              "numEntrants": 29
             },
             {
               "name": "Melee Redemption Bracket",
