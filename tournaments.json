@@ -1,41 +1,12 @@
 {
-  "updatedAt": "2026-12-29T05:43:44.260Z",
+  "updatedAt": "2026-12-30T04:44:07.401Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
-          "name": "Royale with Cheese #74",
-          "id": 987115,
-          "numAttendees": 16,
-          "city": "Lee's Summit",
-          "addrState": "MO",
-          "startAt": 1798506000,
-          "slug": "tournament/royale-with-cheese-74",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/987115/image-c244d89f6c77e4810c47d159be4d95de.png",
-              "type": "profile"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 12
-            },
-            {
-              "name": "Remix Singles",
-              "numEntrants": 6
-            },
-            {
-              "name": "Redemption Bracket",
-              "numEntrants": 4
-            }
-          ]
-        },
-        {
           "name": "PHAZE ➠ FUSION 95",
           "id": 986792,
-          "numAttendees": 19,
+          "numAttendees": 28,
           "city": "Florissant",
           "addrState": "MO",
           "startAt": 1798677000,
@@ -53,7 +24,7 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 19
+              "numEntrants": 28
             },
             {
               "name": "Ultimate Redemption",
@@ -159,7 +130,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 43,
+          "numAttendees": 45,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -176,11 +147,11 @@
           ],
           "events": [
             {
-              "name": "Melee Singles",
-              "numEntrants": 5
+              "name": "Rivals of Aether II",
+              "numEntrants": 6
             },
             {
-              "name": "Rivals of Aether II",
+              "name": "Melee Singles",
               "numEntrants": 5
             },
             {
@@ -201,7 +172,7 @@
             },
             {
               "name": "SSBU Singles",
-              "numEntrants": 33
+              "numEntrants": 35
             },
             {
               "name": "Melee Redemption Bracket",
