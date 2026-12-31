@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-30T04:44:07.401Z",
+  "updatedAt": "2026-12-31T04:49:56.170Z",
   "data": {
     "Missouri": {
       "nodes": [
         {
           "name": "PHAZE ➠ FUSION 95",
           "id": 986792,
-          "numAttendees": 28,
+          "numAttendees": 37,
           "city": "Florissant",
           "addrState": "MO",
           "startAt": 1798677000,
@@ -24,18 +24,18 @@
           "events": [
             {
               "name": "Ultimate Singles",
-              "numEntrants": 28
+              "numEntrants": 37
             },
             {
               "name": "Ultimate Redemption",
-              "numEntrants": 0
+              "numEntrants": 18
             }
           ]
         },
         {
           "name": "Smash Cafe #566",
           "id": 984637,
-          "numAttendees": 2,
+          "numAttendees": 9,
           "city": "Independence",
           "addrState": "MO",
           "startAt": 1798678800,
@@ -52,12 +52,12 @@
           ],
           "events": [
             {
-              "name": "Smash Ultimate Singles",
-              "numEntrants": 2
-            },
-            {
               "name": "Ultimate Redemption",
               "numEntrants": 0
+            },
+            {
+              "name": "Smash Ultimate Singles",
+              "numEntrants": 9
             }
           ]
         },
@@ -130,7 +130,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 45,
+          "numAttendees": 46,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -172,7 +172,7 @@
             },
             {
               "name": "SSBU Singles",
-              "numEntrants": 35
+              "numEntrants": 36
             },
             {
               "name": "Melee Redemption Bracket",
