@@ -1,66 +1,8 @@
 {
-  "updatedAt": "2026-12-31T04:49:56.170Z",
+  "updatedAt": "2027-01-01T05:06:49.554Z",
   "data": {
     "Missouri": {
       "nodes": [
-        {
-          "name": "PHAZE ➠ FUSION 95",
-          "id": 986792,
-          "numAttendees": 37,
-          "city": "Florissant",
-          "addrState": "MO",
-          "startAt": 1798677000,
-          "slug": "tournament/phaze-fusion-95",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/986792/image-77fa2a1859134151ac75f65640ce2f23.png",
-              "type": "profile"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/986792/image-d107ccefd2f8ac8855af869d9186fdc7.jpg",
-              "type": "banner"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Singles",
-              "numEntrants": 37
-            },
-            {
-              "name": "Ultimate Redemption",
-              "numEntrants": 18
-            }
-          ]
-        },
-        {
-          "name": "Smash Cafe #566",
-          "id": 984637,
-          "numAttendees": 9,
-          "city": "Independence",
-          "addrState": "MO",
-          "startAt": 1798678800,
-          "slug": "tournament/smash-cafe-566",
-          "images": [
-            {
-              "url": "https://images.start.gg/images/tournament/984637/image-3d624c99cbed598882e385d51578e905.png",
-              "type": "profile"
-            },
-            {
-              "url": "https://images.start.gg/images/tournament/984637/image-7641a1ba25a14831cebf0e9233a860fb.png",
-              "type": "banner"
-            }
-          ],
-          "events": [
-            {
-              "name": "Ultimate Redemption",
-              "numEntrants": 0
-            },
-            {
-              "name": "Smash Ultimate Singles",
-              "numEntrants": 9
-            }
-          ]
-        },
         {
           "name": "Smash at Midwest Retro #5 (FREE ENTRY)",
           "id": 984208,
