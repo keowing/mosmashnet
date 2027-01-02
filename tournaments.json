@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T05:06:49.554Z",
+  "updatedAt": "2027-01-02T04:39:17.661Z",
   "data": {
     "Missouri": {
       "nodes": [
@@ -16,6 +16,31 @@
             {
               "name": "Ultimate Singles",
               "numEntrants": 1
+            }
+          ]
+        },
+        {
+          "name": "Don't Miss the Tech! #5 @ Crowder Joplin **POT BONUS**",
+          "id": 988022,
+          "numAttendees": 4,
+          "city": "Joplin",
+          "addrState": "MO",
+          "startAt": 1799191800,
+          "slug": "tournament/don-t-miss-the-tech-5-crowder-joplin-pot-bonus",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/988022/image-dd4a03133b1a5ace21666912071edd47.png",
+              "type": "banner"
+            },
+            {
+              "url": "https://images.start.gg/images/tournament/988022/image-2e89b135be87701dd21d5a436729ced3.webp",
+              "type": "profile"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ultimate Singles",
+              "numEntrants": 4
             }
           ]
         },
@@ -41,6 +66,27 @@
             {
               "name": "Learn to Read 10 Singles",
               "numEntrants": 21
+            }
+          ]
+        },
+        {
+          "name": "Pack Rat Infestation January 2027",
+          "id": 988091,
+          "numAttendees": 0,
+          "city": "Warrenton",
+          "addrState": "MO",
+          "startAt": 1799715600,
+          "slug": "tournament/pack-rat-infestation-january-2027",
+          "images": [
+            {
+              "url": "https://images.start.gg/images/tournament/988091/image-202f7dc7de9de82287b1ba16b86a4569.jpg",
+              "type": "profile"
+            }
+          ],
+          "events": [
+            {
+              "name": "Ulitmate Singles",
+              "numEntrants": 0
             }
           ]
         },
@@ -72,7 +118,7 @@
         {
           "name": "The Zou 8",
           "id": 980571,
-          "numAttendees": 46,
+          "numAttendees": 48,
           "city": "Columbia",
           "addrState": "MO",
           "startAt": 1801926000,
@@ -114,7 +160,7 @@
             },
             {
               "name": "SSBU Singles",
-              "numEntrants": 36
+              "numEntrants": 38
             },
             {
               "name": "Melee Redemption Bracket",
